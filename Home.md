@@ -1,6 +1,6 @@
 **nvim-lilpond-suite** is a plugin ([Neovim](https://github.com/neovim/neovim) only) for writing [LilyPond](https://lilypond.org/index.html) scores, with asynchronous make, midi/MP3 player, fast syntax highlighting, and support for LaTex files.
 
-## FEATURES
+This plugin contains :
 
 * **Fast syntax file for LilyPond**
 * **Asynchronous :make** - compile in background without freezing Neovim
