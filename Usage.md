@@ -2,6 +2,18 @@
 
 This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics.
 
+## Mappings
+
+| Mode | Default key   | Description                                      |
+| ---  | ---           | ---                                              |
+| `v`  | `<F12>`       | Automatically add hyphens                        |
+| `v`  | `<F11>`       | `:HyphChLang` function : quickly change language |
+| `n`  | `<leader>ih`  | Insert an hyphen (before cursor)                 |
+| `n`  | `<leader>ah`  | Add an hyphen (after cursor)                     |
+| `n`  | `<leader>dfh` | Delete next hyphen                               |
+| `n`  | `<leader>dFh` | Delete previous hyphen                           |
+| `v`  | `<leader>dh`  | Delete hyphen(s) in visual selection             |
+
 ## Default language
 
 I strongly recommend the `en_DEFAULT` language. It is based on a dictionary created for use with Philip Aker’s Text Editor plugin, used within Finale (Mac version) with suits very well for lyrics.  
@@ -15,7 +27,7 @@ If you want to use a different language, this is possible with this plugin using
 
 That word processor hyphenation dictionaries often don't want to break a word right after the first letter, because that does not look nice in word processor texts. So it might be possible that you have to add some hyphens after the first letter of such lyrics.
 
->Currently this module does not work with line breaks.
+>⚠ Currently this module does not work with line breaks.
 
 ## en_DEFAULT language vs en_EN language
 
@@ -30,13 +42,3 @@ Here is a sample of text :
 * en_EN output :
 
 `avail -- able as -- so -- ci -- ated cre -- ation or -- gan -- isa -- tion`
-
-## Others mappings :
-
-| Mode | Default key   | Description                          |
-| ---  | ---           | ---                                  |
-| `n`  | `<leader>ih`  | Insert an hyphen (before cursor)     |
-| `n`  | `<leader>ah`  | Add an hyphen (after cursor)         |
-| `n`  | `<leader>dfh` | Delete next hyphen                   |
-| `n`  | `<leader>dFh` | Delete previous hyphen               |
-| `v`  | `<leader>dh`  | Delete hyphen(s) in visual selection |
