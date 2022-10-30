@@ -33,7 +33,7 @@ Available languages :
 
 >⚠ Currently this module does not work with line breaks.
 
-## en_DEFAULT language vs en_EN language
+## en_DEFAULT language vs en_GB language
 
 Here is a sample of text :
 
