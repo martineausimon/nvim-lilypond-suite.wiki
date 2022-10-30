@@ -1,1 +1,42 @@
 # Hyphenation function
+
+This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics.
+
+## Default language
+
+I strongly recommend the `en_DEFAULT` language. It is based on a dictionary created for use with Philip Aker’s Text Editor plugin, used within Finale (Mac version) with suits very well for lyrics.  
+You can find more informations about this dictionary on this website : [http://hindson.com.au/info/free/free-english-language-hyphenation-dictionary/](http://hindson.com.au/info/free/free-english-language-hyphenation-dictionary/)  
+
+This dictionary is included in nvim-lilypond-suite, and does not require any dependencies.
+
+## Other languages
+
+If you want to use a different language, this is possible with this plugin using the `:HyphChLang` function (default mapping `<F11>`). It will load a python module called [Pyphen](https://pyphen.org/), wich is also used by OpenOffice and other text softwares (see the [Dependences wiki page](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Installation#hyphenation-function) for this module).  
+
+That word processor hyphenation dictionaries often don't want to break a word right after the first letter, because that does not look nice in word processor texts. So it might be possible that you have to add some hyphens after the first letter of such lyrics.
+
+>Currently this module does not work with line breaks.
+
+## en_DEFAULT language vs en_EN language
+
+Here is a sample of text :
+
+`available associated creation organisation`
+
+* en_DEFAULT output :
+
+`a -- vail -- a -- ble as -- so -- ci -- a -- ted cre -- a -- tion or -- ga -- ni -- sa -- tion`
+
+* en_EN output :
+
+`avail -- able as -- so -- ci -- ated cre -- ation or -- gan -- isa -- tion`
+
+## Others mappings :
+
+| Mode | Default key   | Description                          |
+| ---  | ---           | ---                                  |
+| `n`  | `<leader>ih`  | Insert an hyphen (before cursor)     |
+| `n`  | `<leader>ah`  | Add an hyphen (after cursor)         |
+| `n`  | `<leader>dfh` | Delete next hyphen                   |
+| `n`  | `<leader>dFh` | Delete previous hyphen               |
+| `v`  | `<leader>dh`  | Delete hyphen(s) in visual selection |
