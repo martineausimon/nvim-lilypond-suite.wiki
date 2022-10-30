@@ -16,7 +16,7 @@ This function automatically place hyphens ' **--** ' inside texts to make those 
 
 ## Default language
 
-I strongly recommend the `en_DEFAULT` language. It is based on a dictionary created for use with Philip Aker’s Text Editor plugin, used within Finale (Mac version) with suits very well for lyrics.  
+I strongly recommend the `en_DEFAULT` language. It is based on a dictionary created for use with Philip Aker’s Text Editor plugin, used within Finale (Mac version) which suits very well for lyrics.  
 You can find more informations about this dictionary on this website : [http://hindson.com.au/info/free/free-english-language-hyphenation-dictionary/](http://hindson.com.au/info/free/free-english-language-hyphenation-dictionary/)  
 
 This dictionary is included in nvim-lilypond-suite, and does not require any dependencies.
