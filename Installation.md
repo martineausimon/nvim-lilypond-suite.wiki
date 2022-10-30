@@ -1,4 +1,4 @@
-### nvim-lilypond-suite plugin
+# nvim-lilypond-suite plugin
 
 > **⚠ This plugin requires Nvim >= 0.7**
 
@@ -18,7 +18,9 @@ Plug 'martineausimon/nvim-lilypond-suite'
 Plug 'MunifTanjim/nui.nvim'
 ```
 
-### Dependences
+# Dependences
+
+## Midi/mp3 Player
 
 If you want to use the mp3/midi player, you'll need to install the following packages :
 
@@ -38,3 +40,11 @@ sudo ln -s /usr/share/soundfonts/FluidR3_GM.sf2 /usr/share/soundfonts/default.sf
 ```bash
 sudo pacman -S mpv ffmpeg
 ```
+
+## Hyphenation function
+
+The _Hyphenation_ function works by default (`en_DEFAULT` language) with the [same dictionary used within Finale](http://hindson.com.au/info/free/free-english-language-hyphenation-dictionary/), which is included in this plugin and does not require any dependency.
+
+If you want to use a different language, you'll need to install the [pyphen](https://pyphen.org/) python module. Pyphen is available on [PyPI](https://pypi.org/project/pyphen/). To install, just type `pip install pyphen` as superuser. Pyphen is also packaged for ArchLinux, CentOS, Gentoo, Fedora and Mageia. You will also need to install `python`, and a Python 3 provider in neovim (run `:checkhealth` to confirm if you have the correct runtimes for the provider)
+
+Read the wiki page to have more informations about the _Hyphenation_ function.
