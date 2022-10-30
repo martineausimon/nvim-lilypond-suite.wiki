@@ -7,7 +7,7 @@ This function automatically place hyphens ' **--** ' inside texts to make those 
 | Mode | Default key   | Description                                      |
 | ---  | ---           | ---                                              |
 | `v`  | `<F12>`       | Automatically add hyphens                        |
-| `v`  | `<F11>`       | `:HyphChLang` function : quickly change language |
+| `n`  | `<F11>`       | `:HyphChLang` function : quickly change language |
 | `n`  | `<leader>ih`  | Insert an hyphen (before cursor)                 |
 | `n`  | `<leader>ah`  | Add an hyphen (after cursor)                     |
 | `n`  | `<leader>dfh` | Delete next hyphen                               |
