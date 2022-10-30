@@ -43,6 +43,6 @@ Here is a sample of text :
 
 `a -- vail -- a -- ble as -- so -- ci -- a -- ted cre -- a -- tion or -- ga -- ni -- sa -- tion`
 
-* en_EN output :
+* en_GB output :
 
 `avail -- able as -- so -- ci -- ated cre -- ation or -- gan -- isa -- tion`
