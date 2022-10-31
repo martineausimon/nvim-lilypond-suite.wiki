@@ -201,9 +201,79 @@ $LILYDICTPATH/contexts
 $LILYDICTPATH/translators
 ```
 
-Here's is an example of configuration for [uga-rosa/cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary) :
+## My current config
+
+It requires the following plugins :
+
+[nvim-cmp](https://github.com/hrsh7th/nvim-cmp)
+[cmp-buffer](https://github.com/hrsh7th/cmp-buffer)
+[cmp-path](https://github.com/hrsh7th/cmp-path)
+[cmp-vsnip](https://github.com/hrsh7th/cmp-vsnip)
+[vim-vsnip](https://github.com/hrsh7th/vim-vsnip)
+[cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary)
+[cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 
 ```lua
+local cmp = require('cmp')
+
+vim.o.completeopt="menu,menuone,noselect"
+
+cmp.setup({
+  formatting = {
+    format = function(entry, item)
+      item.kind = ({
+        Text = "",
+        })[item.kind]
+      item.menu = ({
+        cmp_tabnine = ' ',
+        path        = ' ',
+        dictionary  = ' ', 
+        buffer      = ' ', 
+        })[entry.source.name]
+      return item
+    end,
+  },
+  snippet = {
+    expand = function(args)
+      vim.fn["vsnip#anonymous"](args.body)
+    end,
+  },
+  completion = {
+    keyword_length = 2
+  },
+  window = {
+    completion = {
+      border = {'┌', '─', '┐', '│', '┘', '─', '└', '│'},
+      winhighlight = 'Normal:CmpPmenu,' ..
+        'FloatBorder:CmpPmenuBorder,' ..
+        'CursorLine:PmenuSel,' ..
+        'Search:None'
+    },
+    documentation = false
+  },
+  mapping = cmp.mapping.preset.insert({
+    ['<tab>'] = cmp.mapping(
+      cmp.mapping.select_next_item(), { 'i', 's' }
+    ),
+    ['<S-Tab>'] = cmp.mapping(
+      cmp.mapping.select_prev_item(), { 'i', 's' }
+    ),
+    ['<C-b>'] = cmp.mapping.scroll_docs(-4),
+    ['<C-f>'] = cmp.mapping.scroll_docs(4),
+    ['<C-Space>'] = cmp.mapping.complete(),
+    ['<C-e>'] = cmp.mapping.abort(),
+    ['<CR>'] = cmp.mapping.confirm({ select = false }),
+  }),
+  sources = cmp.config.sources({
+    { name = 'cmp_tabnine' },
+    { name = 'path', keyword_length = 1 },
+    { name = 'nvim_lsp' },
+    { name = 'vsnip' },
+    { name = 'dictionary' },
+    { name = 'buffer' },
+  })
+})
+
 require("cmp_dictionary").setup({
   dic = {
     ["lilypond"] = {
