@@ -83,7 +83,7 @@ require('nvls').setup({
 
 # Per-folder configuration
 
-This plugin also has a feature for per-folder configuration (see the Multiple files projects section in the wiki) : Create a `.lilyrc` file in the project folder containing `require('nvls').setup() function. It will be automatically loaded when editing files in the relevant directory.
+This plugin also has a feature for per-folder configuration (see the Multiple files projects section in the wiki) : Create a `.lilyrc` file in the project folder containing `require('nvls').setup()` function. It will be automatically loaded when editing files in the relevant directory.
 
 # Highlightings
 
