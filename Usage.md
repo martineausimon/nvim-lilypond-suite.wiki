@@ -25,13 +25,13 @@ This dictionary is included in nvim-lilypond-suite, and does not require any dep
 
 If you want to use a different language, this is possible with this plugin using the `:HyphChLang` function (default mapping `<F11>`). It will load a python module called [Pyphen](https://pyphen.org/), wich is also used by OpenOffice and other text softwares (see the [Dependences wiki page](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Installation#hyphenation-function) for this module).  
 
+>⚠ Currently this module does not work with line breaks.
+
 That word processor hyphenation dictionaries often don't want to break a word right after the first letter, because that does not look nice in word processor texts. So it might be possible that you have to add some hyphens after the first letter of such lyrics.
 
 Available languages :
 
 `af_ZA, be_BY, bg_BG, ca, cs_CZ, da_DK, de_AT, de_CH, de_DE, el_GR, en_GB, en_US, eo, es, et_EE, fr, gl, hr_HR, hu_HU, id_ID, is, it_IT, lt, lv_LV, mn_MN, nb_NO, nl_NL, nn_NO, pl_PL, pt_BR, pt_PT, ro_RO, ru_RU, sk_SK, sl_SI, sq_AL, sr, sr_Latn, sv, te_IN, uk_UA, zu_ZA`
-
->⚠ Currently this module does not work with line breaks.
 
 ## en_DEFAULT language vs en_GB language
 
