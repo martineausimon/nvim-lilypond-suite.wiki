@@ -175,7 +175,9 @@ N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191
 
 # Auto-completion
 
-Recommended settings : install [coc.nvim](https://github.com/neoclide/coc.nvim) and `coc-dictionary` & `coc-tabnine` : works out of the box !
+## Recommended settings
+
+Install [coc.nvim](https://github.com/neoclide/coc.nvim) and `coc-dictionary` & `coc-tabnine` : works out of the box !
 
 If you want to use another completion plugin like [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp) with [uga-rosa/cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary), nvim-lilypond-suite uses the following dictionary files :
 
