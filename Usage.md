@@ -2,19 +2,19 @@
 
 ## Lilypond
 
-| Mode | Default key   | Description                                                                     |
-| ---  | ---           | ---                                                                             |
-| `n`  | `<F3>`        | `:LilyPlayer` command : Convert midi file to mp3 and play in a floating window |
-| `n`  | `<F4>`        | Insert current version                                                          |
-| `n`  | `<F5>`        | `:LilyCmp` command : Save & compile pdf (or other format output)               |
-| `n`  | `<F6>`        | `:Viewer` command Open %.pdf (or other format output)                          |
-| `n`  | `<F11>`       | `:HyphChLang` command : quickly change language                                |
-| `v`  | `<F12>`       | Automatically add hyphens                                                       |
-| `n`  | `<leader>ih`  | Insert an hyphen (before cursor)                                                |
-| `n`  | `<leader>ah`  | Add an hyphen (after cursor)                                                    |
-| `n`  | `<leader>dfh` | Delete next hyphen                                                              |
-| `n`  | `<leader>dFh` | Delete previous hyphen                                                          |
-| `v`  | `<leader>dh`  | Delete hyphen(s) in visual selection                                            |
+| Mode | Default key  | Description                                                                    |
+| ---  | ---          | ---                                                                            |
+| `n`  | `<F3>`       | `:LilyPlayer` command : Convert midi file to mp3 and play in a floating window |
+| `n`  | `<F4>`       | Insert current version                                                         |
+| `n`  | `<F5>`       | `:LilyCmp` command : Save & compile pdf (or other format output)               |
+| `n`  | `<F6>`       | `:Viewer` command Open %.pdf (or other format output)                          |
+| `n`  | `<F11>`      | `:HyphChLang` command : quickly change language                                |
+| `v`  | `<F12>`      | Automatically add hyphens                                                      |
+| `n`  | `<leader>ih` | Insert an hyphen (before cursor)                                               |
+| `n`  | `<leader>ah` | Add an hyphen (after cursor)                                                   |
+| `n`  | `<leader>dh` | Delete next hyphen                                                             |
+| `n`  | `<leader>dH` | Delete previous hyphen                                                         |
+| `v`  | `<leader>dh` | Delete hyphen(s) in visual selection                                           |
 
 ## LaTex
 
