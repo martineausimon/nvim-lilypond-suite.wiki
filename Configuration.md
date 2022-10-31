@@ -1,3 +1,7 @@
+> **⚠ All the following settings are in lua (with e.g. `init.lua`)**
+> If you use a vimscript config with `init.vim`, you can you can insert the lua lines surrounded by `lua << EOF` and `EOF`
+
+
 # Customize default settings
 
 Here is the default configuration that you can copy-paste and modify in your init.lua :
