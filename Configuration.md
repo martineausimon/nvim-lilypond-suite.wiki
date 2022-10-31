@@ -120,7 +120,7 @@ hi(0, 'SpecialChar',    { ctermfg = "lightMagenta", bold = true })
 hi(0, 'PreCondit',      { ctermfg = "cyan" })
 ```
 
-N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191845626-4ba6224c-46c3-484f-a355-5cf10a66889f.png), I don't use any colorscheme, it's just [st](https://st.suckless.org/) terminal with Xresouces patch. Here's the colors from my `.Xresources` :
+N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191845626-4ba6224c-46c3-484f-a355-5cf10a66889f.png), I don't use any colorscheme, it's just [st](https://st.suckless.org/) terminal with Xresouces patch. Here are the colors from my `.Xresources` :
 
 ```config
 *color0:  #222D31
