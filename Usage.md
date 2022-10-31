@@ -39,7 +39,7 @@
 
 # Hyphenation function
 
-This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics. All mappings for this function are listed on the Mappings section
+This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics. All mappings for this function are listed on the [LilyPond mappings section](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Usage#lilypond)
 
 ## Default language
 
