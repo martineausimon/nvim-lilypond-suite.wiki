@@ -23,7 +23,7 @@ This dictionary is included in nvim-lilypond-suite, and does not require any dep
 
 ## Other languages
 
-If you want to use a different language, this is possible with this plugin using the `:HyphChLang` function (default mapping `<F11>`). It will load a python module called [Pyphen](https://pyphen.org/), wich is also used by OpenOffice and other text softwares (see the [Dependences wiki page](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Installation#hyphenation-function) for this module).  
+If you want to use a different language, this is possible with this plugin using the `:HyphChLang` function (default mapping `<F11>`). It will load a python module called [Pyphen](https://pyphen.org/), which is also used by OpenOffice and other text softwares (see the [Dependences wiki page](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Installation#hyphenation-function) for this module).  
 
 >⚠ Currently this module does not work with line breaks.
 
