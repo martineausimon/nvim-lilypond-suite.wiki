@@ -1,5 +1,5 @@
 > **⚠ All the following settings are in lua (with e.g. `init.lua`)**
-> If you use a vimscript config with `init.vim`, you can you can insert the lua lines surrounded by `lua << EOF` and `EOF`
+> If you use a vimscript config with `init.vim`, you can insert the lua lines surrounded by `lua << EOF` and `EOF`
 
 
 # Customize default settings
