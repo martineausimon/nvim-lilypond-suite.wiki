@@ -122,55 +122,23 @@ hi(0, 'PreCondit',      { ctermfg = "cyan" })
 
 N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191845626-4ba6224c-46c3-484f-a355-5cf10a66889f.png), I don't use any colorscheme, it's just [st](https://st.suckless.org/) terminal with Xresouces patch. Here's the colors from my `.Xresources` :
 
-```xdefaults
-!! black dark/light
-*color0:                 #222D31
-*color8:                 #384245
-!! red dark/light
-*color1:                 #AB4642
-*color9:                 #BF616A
-!! green dark/light
-*color2:                 #7E807E
-*color10:                #8D8F8D
-!! yellow dark/light
-*color3:                 #F7CA88
-*color11:                #EBCB8B
-!! blue dark/light
-*color4:                 #81A1C1
-*color12:                #81A1C1
-!! magenta dark/light
-*color5:                 #BA8BAF
-*color13:                #B48EAD
-!! cyan dark/light
-*color6:                 #88C0D0
-*color14:                #8FBCBB
-!! white dark/light
-*color7:                 #d8d8d8
-*color15:                #f8f8f8
-!! black dark/light
-*color0:                 #222D31
-*color8:                 #384245
-!! red dark/light
-*color1:                 #AB4642
-*color9:                 #BF616A
-!! green dark/light
-*color2:                 #7E807E
-*color10:                #8D8F8D
-!! yellow dark/light
-*color3:                 #F7CA88
-*color11:                #EBCB8B
-!! blue dark/light
-*color4:                 #81A1C1
-*color12:                #81A1C1
-!! magenta dark/light
-*color5:                 #BA8BAF
-*color13:                #B48EAD
-!! cyan dark/light
-*color6:                 #88C0D0
-*color14:                #8FBCBB
-!! white dark/light
-*color7:                 #d8d8d8
-*color15:                #f8f8f8
+```config
+*color0:  #222D31
+*color1:  #AB4642
+*color2:  #7E807E
+*color3:  #F7CA88
+*color4:  #81A1C1
+*color5:  #BA8BAF
+*color6:  #88C0D0
+*color7:  #d8d8d8
+*color8:  #384245
+*color9:  #BF616A
+*color10: #8D8F8D
+*color11: #EBCB8B
+*color12: #81A1C1
+*color13: #B48EAD
+*color14: #8FBCBB
+*color15: #f8f8f8
 ```
 
 # Auto-completion
