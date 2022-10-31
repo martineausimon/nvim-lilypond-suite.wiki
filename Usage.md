@@ -1,18 +1,45 @@
+# Mappings & commands
+
+## Lilypond
+
+| Mode | Default key   | Description                                                                     |
+| ---  | ---           | ---                                                                             |
+| `n`  | `<F3>`        | `:LilyPlayer` command : Convert midi file to mp3 and play in a floating window |
+| `n`  | `<F4>`        | Insert current version                                                          |
+| `n`  | `<F5>`        | `:LilyCmp` command : Save & compile pdf (or other format output)               |
+| `n`  | `<F6>`        | `:Viewer` command Open %.pdf (or other format output)                          |
+| `n`  | `<F11>`       | `:HyphChLang` command : quickly change language                                |
+| `v`  | `<F12>`       | Automatically add hyphens                                                       |
+| `n`  | `<leader>ih`  | Insert an hyphen (before cursor)                                                |
+| `n`  | `<leader>ah`  | Add an hyphen (after cursor)                                                    |
+| `n`  | `<leader>dfh` | Delete next hyphen                                                              |
+| `n`  | `<leader>dFh` | Delete previous hyphen                                                          |
+| `v`  | `<leader>dh`  | Delete hyphen(s) in visual selection                                            |
+
+## LaTex
+
+| Mode | Default mappings | Description                                                    |
+| ---  | ---              | ---                                                            |
+| `n`  | `<F3>`           | `:ToggleSyn` command : Enable or disable LilyPond embed syntax |
+| `n`  | `<F5>`           | `:TexCmp` command : Save & compile pdf                         |
+| `n`  | `<F6>`           | `:Viewer` command : Open %.pdf                                 |
+
+## Player mappings (LilyPond only)
+
+| Key                 | Description                                     |
+| ---                 | ---                                             |
+| `<A-Space>`         | Switch between player and LilyPond buffers      |
+| `q` and `<Esc>`     | Exit player                                     |
+| `p`                 | Play / Pause                                    |
+| `<A-l>`             | Loop start/stop/clean                           |
+| `h` and `l`         | Seek backward/forward 5 sec                     |
+| `<S-h>` and `<S-l>` | Seek backward/forward 1 sec                     |
+| `<S-j>` and `<S-k>` | Halve/double current playback speed             |
+| `j` and `k`         | Decrease/increase current playback speed by 10% |
+
 # Hyphenation function
 
-This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics.
-
-## Mappings
-
-| Mode | Default key   | Description                                      |
-| ---  | ---           | ---                                              |
-| `v`  | `<F12>`       | Automatically add hyphens                        |
-| `n`  | `<F11>`       | `:HyphChLang` function : quickly change language |
-| `n`  | `<leader>ih`  | Insert an hyphen (before cursor)                 |
-| `n`  | `<leader>ah`  | Add an hyphen (after cursor)                     |
-| `n`  | `<leader>dfh` | Delete next hyphen                               |
-| `n`  | `<leader>dFh` | Delete previous hyphen                           |
-| `v`  | `<leader>dh`  | Delete hyphen(s) in visual selection             |
+This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics. All mappings for this function are listed on the Mappings section
 
 ## Default language
 
