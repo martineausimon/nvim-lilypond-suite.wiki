@@ -87,7 +87,7 @@ This plugin also has a feature for per-folder configuration (see the Multiple fi
 
 # Highlightings
 
-## Recommended sync settings
+## Recommended syntax sync settings
 
 Add this lines to your `init.lua` :
 
@@ -100,15 +100,17 @@ vim.api.nvim_create_autocmd('BufEnter', {
 
 ## Highlight groups
 
+Here are the groups used for syntax highlighting :
+
 | Group     | Elements                                                     |
 | ---       | ---                                                          |
 | Function  | Pitches                                                      |
 | Statement | Music functions like `\relative` ...                         |
 | Keyword   | Markup functions, contained in `\markup { ... }`             |
 | Label     | Clefs, repeat types, pitch language name, accidentals styles |
-| Tag       |  Variable like `melody =`                                    |
+| Tag       | Variable like `melody =`                                     |
 | PreCondit | Attributes and scheme attributes                             |
-| Include   |  Grobs, like `TimeSignature`                                 |
+| Include   | Grobs, like `TimeSignature`                                  |
 | Type      | Engravers, like `Arpeggio_engraver`, Contexts                |
 
 You can choose your Highlights in `init.lua`, e.g :
