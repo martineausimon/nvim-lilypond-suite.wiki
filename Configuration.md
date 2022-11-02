@@ -289,3 +289,113 @@ require("cmp_dictionary").setup({
   },
 })
 ```
+
+# Point and click
+
+## Neovim Remote
+
+To use the "point and click", Nvim must be launched with remote function. 
+
+### Vanilla Neovim
+
+Since a few months, there's a built-in option :
+
+Open your file with a server listening :
+
+```bash 
+nvim --listen ~/.cache/nvim/server.pipe file.ly
+```
+
+Configure your point & click with something like the following (read the next section of the wiki to adjust it) :
+
+```bash
+nvim --server ~/.cache/nvim/server.pipe --remote-send "<cmd>call cursor($line,$col)<cr>"
+```
+
+That's basically the principle. But Nvim does not have the `--servername` functionality, so there can only be one file per server, which greatly limits the use of this function for point and click.
+
+### Neovim-remote
+
+I really recommend using the [neovim-remote](https://github.com/mhinz/neovim-remote) package, which for me solves all remote issues. You can open your `.ly` files as usual, and neovim-remote works perfectly, even with multiple `.ly` files open in the same session.
+
+**The rest of this section will be based exclusively on the config of neovim-remote, but you can adapt the commands to use the built-in function if you prefer.**
+
+## Configure the Point and Click
+
+### Easy (and quite robust) way
+
+* Install [neovim-remote](https://github.com/mhinz/neovim-remote)
+
+The `lilypond-invoke-editor` is very good, but it sometimes causes problems, especially with filenames containing spaces. And `xdg-open` is (for me) quite bloated and complicated to use. Sometimes the lilypond file is opened in the browser, sometimes not opened at all... The following configuration will bypass these two software. It's much simpler and more effective for me, but if you opt for a more classic configuration, go directly to the next section.
+
+* Option 1 : Add this lines to `/usr/bin/xdg-open` (e.g. line 36) :
+
+```bash
+if [[ "$@" == textedit://*ly:* ]]; then
+  tmp=${@#*://} tmp="${tmp%%:*}" attr=${@#*ly:}
+  file="${tmp//%20/\\ }"
+  line=${attr%:*:*}
+  col=${attr##*:}
+  nvr -s +:"dr $file | call cursor($line, $col)"
+  exit
+fi
+```
+
+And that is all !
+
+* Option 2 : if you don't want to modify xdg-open :
+
+Create a file called `xdg-open` in `$HOME/.local/bin/` containing this code :
+
+```bash
+if [[ "$@" == textedit://*ly:* ]]; then
+  tmp=${@#*://} tmp="${tmp%%:*}" attr=${@#*ly:}
+  file="${tmp//%20/\\ }"
+  line=${attr%:*:*}
+  col=${attr##*:}
+  nvr -s +:"dr $file | call cursor($line, $col)"
+  exit
+fi
+/usr/bin/xdg-open "$@"
+```
+
+Make this file executable : 
+
+```bash
+chmod +x $HOME/.local/bin/xdg-open
+```
+
+Add the folder to your path (in `.bashrc`) :
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+### Classic way
+
+> ⚠ This config don't work with files names (and dir names) containing spaces.
+
+* Install [neovim-remote](https://github.com/mhinz/neovim-remote) 
+
+* Add this line to `~/.profile` (or `~/.bashrc`) :
+
+```bash
+export LYEDITOR="nvr -s +:'dr %(file)s | call cursor(%(line)s,%(char)s+1)'"
+```
+
+* Follow the instructions on the [LilyPond website](https://lilypond.org/doc/v2.23/Documentation/usage/configuring-the-system-for-point-and-click#) to configure the system and create `lilypond-invoke-editor.desktop`
+
+* Reboot or reload session
+
+## Pdf reader
+
+### Zathura
+
+Recommended pdf viewer : [zathura](https://pwmt.org/projects/zathura/) with [zathura-pdf-mupdf plugin](https://pwmt.org/projects/zathura-pdf-mupdf/)
+
+### Okular
+
+Alternate `custom text editor` command, for [Okular](https://github.com/KDE/okular) :
+```bash
+nvr +:'dr %f | call cursor(%l,%c+1)'
+```
