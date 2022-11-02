@@ -318,7 +318,7 @@ That's basically the principle. But Nvim does not have the `--servername` functi
 
 I really recommend using the [neovim-remote](https://github.com/mhinz/neovim-remote) package, which for me solves all remote issues. You can open your `.ly` files as usual, and neovim-remote works perfectly, even with multiple `.ly` files open in the same session.
 
-**The rest of this section will be based exclusively on the config of neovim-remote, but you can adapt the commands to use the built-in function if you prefer.**
+**The rest of this section will be exclusively a config with neovim-remote, but you can adapt the commands to use the built-in function if you prefer.**
 
 ## Configure the Point and Click
 
