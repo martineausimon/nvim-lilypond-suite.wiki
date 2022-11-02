@@ -312,7 +312,7 @@ Configure your point & click with something like the following (read the next se
 nvim --server ~/.cache/nvim/server.pipe --remote-send "<cmd>call cursor($line,$col)<cr>"
 ```
 
-That's basically the principle. But Nvim does not have the `--servername` functionality, so there can only be one file per server, which greatly limits the use of this function for point and click.
+That's basically the principle. But Nvim does not have the `--servername` functionality, so there can only be one file per Nvim instance, and you must manually specify a server for all files, which greatly limits the use of this function for point and click.
 
 ### Neovim-remote
 
