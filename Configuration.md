@@ -294,7 +294,7 @@ require("cmp_dictionary").setup({
 
 ## Neovim Remote
 
-To use the "point and click", Nvim must be launched with remote function. 
+To use the "point and click", Nvim must be launched with remote function.
 
 ### Vanilla Neovim
 
@@ -306,7 +306,7 @@ Open your file with a server listening :
 nvim --listen ~/.cache/nvim/server.pipe file.ly
 ```
 
-Configure your point & click with something like the following (read the next section of the wiki to adjust it) :
+Configure your point & click with something like the following (read the next sections of the wiki to adjust it) :
 
 ```bash
 nvim --server ~/.cache/nvim/server.pipe --remote-send "<cmd>call cursor($line,$col)<cr>"
@@ -327,7 +327,7 @@ I really recommend using the [neovim-remote](https://github.com/mhinz/neovim-rem
 * Install [neovim-remote](https://github.com/mhinz/neovim-remote)
 
 The `lilypond-invoke-editor` is very good, but it sometimes causes problems, especially with filenames containing spaces. And `xdg-open` is (for me) quite bloated and complicated to use for a simple resource opener.  
-The following configuration will bypass these two softwares. It's much simpler and more effective for me, but if you opt for a more classic configuration, go directly to the next section.
+The following configuration will bypass these two softwares. It's much simpler and more effective for me, but if you opt for a more classic configuration, go directly to the [next section](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#classic-way).
 
 * Option 1 : Add this lines to `/usr/bin/xdg-open` (e.g. line 36) :
 
@@ -344,7 +344,7 @@ fi
 
 And that is all !
 
-* Option 2 : if you don't want to modify xdg-open :
+* Option 2 : if you don't want to modify `xdg-open` :
 
 Create a file called `xdg-open` in `$HOME/.local/bin/` containing this code :
 
