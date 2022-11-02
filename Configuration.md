@@ -2,7 +2,7 @@
 > If you use a vimscript config with `init.vim`, you can insert the lua lines surrounded by `lua << EOF` and `EOF`
 
 
-# Customize default settings
+# CUSTOMIZE DEFAULT SETTINGS
 
 Here is the default configuration that you can copy-paste and modify in your init.lua :
 
@@ -81,11 +81,11 @@ require('nvls').setup({
   }
 ```
 
-# Per-folder configuration
+# PER-FOLDER CONFIGURATION
 
 This plugin also has a feature for per-folder configuration (see the Multiple files projects section in the wiki) : Create a `.lilyrc` file in the project folder containing `require('nvls').setup()` function. It will be automatically loaded when editing files in the relevant directory.
 
-# Highlightings
+# HIGHLIGHTINGS
 
 ## Recommended syntax sync settings
 
@@ -147,7 +147,7 @@ N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191
 *color15: #f8f8f8
 ```
 
-# Error messages
+# ERROR MESSAGES
 
 Error messages are sended to the QuickFix window (see [:h quickfix](https://vimhelp.org/quickfix.txt.html#quickfix)). You can open it manually with `:copen`, or using an autocommand. The following autocmd will open quickfix when there are recognized errors. If the window is already open and there are no recognized errors, close the window :
 
@@ -158,7 +158,7 @@ vim.api.nvim_create_autocmd( 'QuickFixCmdPost', {
 })
 ```
 
-# Auto-completion
+# AUTO-COMPLETION
 
 ## Recommended settings
 
@@ -290,7 +290,7 @@ require("cmp_dictionary").setup({
 })
 ```
 
-# Point and click
+# POINT AND CLICK
 
 ## Neovim Remote
 
