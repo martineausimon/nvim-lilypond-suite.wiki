@@ -326,7 +326,8 @@ I really recommend using the [neovim-remote](https://github.com/mhinz/neovim-rem
 
 * Install [neovim-remote](https://github.com/mhinz/neovim-remote)
 
-The `lilypond-invoke-editor` is very good, but it sometimes causes problems, especially with filenames containing spaces. And `xdg-open` is (for me) quite bloated and complicated to use. Sometimes the lilypond file is opened in the browser, sometimes not opened at all... The following configuration will bypass these two software. It's much simpler and more effective for me, but if you opt for a more classic configuration, go directly to the next section.
+The `lilypond-invoke-editor` is very good, but it sometimes causes problems, especially with filenames containing spaces. And `xdg-open` is (for me) quite bloated and complicated to use for a simple resource opener.  
+The following configuration will bypass these two softwares. It's much simpler and more effective for me, but if you opt for a more classic configuration, go directly to the next section.
 
 * Option 1 : Add this lines to `/usr/bin/xdg-open` (e.g. line 36) :
 
