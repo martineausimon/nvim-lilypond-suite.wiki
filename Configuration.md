@@ -81,9 +81,13 @@ require('nvls').setup({
   }
 ```
 
+---
+
 # PER-FOLDER CONFIGURATION
 
-This plugin also has a feature for per-folder configuration (see the Multiple files projects section in the wiki) : Create a `.lilyrc` file in the project folder containing `require('nvls').setup()` function. It will be automatically loaded when editing files in the relevant directory.
+This plugin also has a feature for per-folder configuration (see the [Multiple files projects](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Usage#multiple-files-projects) section in the wiki) : Create a `.lilyrc` file in the project folder containing `require('nvls').setup()` function. It will be automatically loaded when editing files in the relevant directory.
+
+---
 
 # HIGHLIGHTINGS
 
@@ -147,6 +151,8 @@ N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191
 *color15: #f8f8f8
 ```
 
+---
+
 # ERROR MESSAGES
 
 Error messages are sended to the QuickFix window (see [:h quickfix](https://vimhelp.org/quickfix.txt.html#quickfix)). You can open it manually with `:copen`, or using an autocommand. The following autocmd will open quickfix when there are recognized errors. If the window is already open and there are no recognized errors, close the window :
@@ -157,6 +163,8 @@ vim.api.nvim_create_autocmd( 'QuickFixCmdPost', {
   pattern = "*"
 })
 ```
+
+---
 
 # AUTO-COMPLETION
 
@@ -289,6 +297,8 @@ require("cmp_dictionary").setup({
   },
 })
 ```
+
+---
 
 # POINT AND CLICK
 
