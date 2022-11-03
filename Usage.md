@@ -37,6 +37,8 @@
 | `<S-j>` and `<S-k>` | Halve/double current playback speed             |
 | `j` and `k`         | Decrease/increase current playback speed by 10% |
 
+---
+
 # HYPHENATION FUNCTION
 
 This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics. All mappings for this function are listed on the [LilyPond mappings section](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Usage#lilypond)
