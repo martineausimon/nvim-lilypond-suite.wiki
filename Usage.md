@@ -1,4 +1,4 @@
-# Mappings & commands
+# MAPPINGS & COMMANDS
 
 ## Lilypond
 
@@ -37,7 +37,7 @@
 | `<S-j>` and `<S-k>` | Halve/double current playback speed             |
 | `j` and `k`         | Decrease/increase current playback speed by 10% |
 
-# Hyphenation function
+# HYPHENATION FUNCTION
 
 This function automatically place hyphens ' **--** ' inside texts to make those texts usable as lyrics. All mappings for this function are listed on the [LilyPond mappings section](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Usage#lilypond)
 
@@ -77,3 +77,24 @@ Here is a sample of text :
 * Frescobaldi output :
 
 `avail -- able as -- so -- ci -- at -- ed cre -- ation or -- gan -- i -- sa -- tion`
+
+---
+
+# MULTIPLE FILES PROJECTS
+
+When working on a multiple files project, with `\include`d sources in a main file, only the file called `main.ly` in current folder is selected for compilation, open pdf and play midi. You can change this default by editing `main_file` and `main_folder` options in [`require('nvls').setup()`](#configuration)
+
+Two ways are possible to define a custom main file per project folder (see discussion with [niveK77pur](https://github.com/martineausimon/nvim-lilypond-suite/issues?q=is%3Aissue+is%3Aopen+author%3AniveK77pur) on [issue #3](https://github.com/martineausimon/nvim-lilypond-suite/issues/3)) :
+
+* using a local vimrc file
+
+If you already use a plugin like [exrc.nvim](https://github.com/MunifTanjim/exrc.nvim) to work with local nvim config files, you can add the [`require('nvls').setup()`](#configuration)
+
+Be careful to not open severals projects in the same nvim session, and always open files from working directory.
+
+* using .lilyrc config file
+
+You can define a custom main file by creating a `.lilyrc` file (lua only) in the project directory containing [`require('nvls').setup()`](#configuration) function.
+
+This file is called on each command (compile, open, play midi file), and should work if you open differents projects with differents main files in the same nvim session, even if you call files from another directory.
+
