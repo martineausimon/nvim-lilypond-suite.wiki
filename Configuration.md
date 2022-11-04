@@ -130,6 +130,19 @@ hi(0, 'SpecialChar',    { ctermfg = "lightMagenta", bold = true })
 hi(0, 'PreCondit',      { ctermfg = "cyan" })
 ```
 
+## Highlight pitches for others languages
+
+If you use others languages for pitch names, you can configure nvim-lilypond-suite to highlight the right words with `pitches_language` option in [`require('nvls').setup()`](#configuration)
+
+For now, only *english*, *français*, *nohl* (no highlight) and *default* highlights are availables.  
+
+>TODO : create pitches pattern for other languages
+
+## Lighter syntax highlighting
+
+Since [7df532e](https://github.com/martineausimon/nvim-lilypond-suite/commit/7df532ef0476299b03cc72e3160e13c7ae54488c) commit, I changed my method for syntax highlighting and avoided word lists as much as possible, for more lightness. You can also define `pitches_language = "nohl"` in [`require('nvls').setup()`](#configuration) to avoid pitches highlighting.
+
+
 N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191845626-4ba6224c-46c3-484f-a355-5cf10a66889f.png), I don't use any colorscheme, it's just [st](https://st.suckless.org/) terminal with Xresouces patch. Here are the colors from my `.Xresources` :
 
 ```config
