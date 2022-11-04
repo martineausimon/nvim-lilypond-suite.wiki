@@ -85,19 +85,34 @@ Here is a sample of text :
 
 # MULTIPLE FILES PROJECTS
 
-When working on a multiple files project, with `\include`d sources in a main file, only the file called `main.ly` in current folder is selected for compilation, open pdf and play midi. You can change this default by editing `main_file` and `main_folder` options in [`require('nvls').setup()`](#configuration)
+When working on a multiple files project, with `\include`d sources in a main file, only the file called `main.ly` in current folder is selected for compilation, open pdf and play midi. You can change this default by editing `main_file` and `main_folder` options in [`require('nvls').setup()`](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#customize-default-settings)
 
 Two ways are possible to define a custom main file per project folder (see discussion with [niveK77pur](https://github.com/martineausimon/nvim-lilypond-suite/issues?q=is%3Aissue+is%3Aopen+author%3AniveK77pur) on [issue #3](https://github.com/martineausimon/nvim-lilypond-suite/issues/3)) :
 
 * using a local vimrc file
 
-If you already use a plugin like [exrc.nvim](https://github.com/MunifTanjim/exrc.nvim) to work with local nvim config files, you can add the [`require('nvls').setup()`](#configuration)
+If you already use a plugin like [exrc.nvim](https://github.com/MunifTanjim/exrc.nvim) to work with local nvim config files, you can add the [`require('nvls').setup()`](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#customize-default-settings)
 
 Be careful to not open severals projects in the same nvim session, and always open files from working directory.
 
 * using .lilyrc config file
 
-You can define a custom main file by creating a `.lilyrc` file (lua only) in the project directory containing [`require('nvls').setup()`](#configuration) function.
+You can define a custom main file by creating a `.lilyrc` file (lua only) in the project directory containing [`require('nvls').setup()`](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#customize-default-settings) function.
 
 This file is called on each command (compile, open, play midi file), and should work if you open differents projects with differents main files in the same nvim session, even if you call files from another directory.
 
+---
+
+# LATEX
+
+# lilypond-book or lyluatex
+
+This plugin works with `lilypond-book` by default if the `.tex` file contains `\begin{lilypond}`. To use `lyluatex`, just add `\usepackage{lyluatex}` to your preamble. 
+
+>NOTE : `lyluatex` package does not allow files containing spaces, and does not allow compiling in a directory other than the working directory
+
+Syntax highlighting can be slow with embedded LilyPond, you can use `<F3>` to activate or deactivate it.
+
+# Clean log files on exit
+
+Define `true` to `clean_logs` option in [`require('nvls').setup()`](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#customize-default-settings)
