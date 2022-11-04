@@ -105,7 +105,7 @@ This file is called on each command (compile, open, play midi file), and should 
 
 # LATEX
 
-# lilypond-book or lyluatex
+## lilypond-book or lyluatex
 
 This plugin works with `lilypond-book` by default if the `.tex` file contains `\begin{lilypond}`. To use `lyluatex`, just add `\usepackage{lyluatex}` to your preamble. 
 
@@ -113,6 +113,6 @@ This plugin works with `lilypond-book` by default if the `.tex` file contains `\
 
 Syntax highlighting can be slow with embedded LilyPond, you can use `<F3>` to activate or deactivate it.
 
-# Clean log files on exit
+## Clean log files on exit
 
 Define `true` to `clean_logs` option in [`require('nvls').setup()`](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#customize-default-settings)
