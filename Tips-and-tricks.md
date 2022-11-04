@@ -19,7 +19,7 @@ Adjust space between systems using this line (in `\renewcommand` or `\newcommand
 
 ---
 
-# OTHER
+# OTHERS
 
 ## Compile automatically on save
 
