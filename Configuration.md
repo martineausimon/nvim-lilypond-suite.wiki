@@ -142,8 +142,9 @@ For now, only *english*, *français*, *nohl* (no highlight) and *default* highli
 
 Since [7df532e](https://github.com/martineausimon/nvim-lilypond-suite/commit/7df532ef0476299b03cc72e3160e13c7ae54488c) commit, I changed my method for syntax highlighting and avoided word lists as much as possible, for more lightness. You can also define `pitches_language = "nohl"` in [`require('nvls').setup()`](#configuration) to avoid pitches highlighting.
 
+## Colorschemes
 
-N.B.: in the [screenshot](https://user-images.githubusercontent.com/89019438/191845626-4ba6224c-46c3-484f-a355-5cf10a66889f.png), I don't use any colorscheme, it's just [st](https://st.suckless.org/) terminal with Xresouces patch. Here are the colors from my `.Xresources` :
+I haven't tested this plugin with different colorschemes, but it should work. In the [screenshot](https://user-images.githubusercontent.com/89019438/191845626-4ba6224c-46c3-484f-a355-5cf10a66889f.png), I use the default colorscheme in [st](https://st.suckless.org/) terminal with Xresouces patch. Here are the colors from my `.Xresources` :
 
 ```config
 *color0:  #222D31
