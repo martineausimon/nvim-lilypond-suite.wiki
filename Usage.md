@@ -5,6 +5,7 @@
 | Mode | Default key  | Description                                                                    |
 | ---  | ---          | ---                                                                            |
 | `n`  | `<F3>`       | `:LilyPlayer` command : Convert midi file to mp3 and play in a floating window |
+| `v`  | `<F3>`       | QuickPlayer : play visual selection only (experimental)                        |
 | `n`  | `<F4>`       | Insert current version                                                         |
 | `n`  | `<F5>`       | `:LilyCmp` command : Save & compile pdf (or other format output)               |
 | `n`  | `<F6>`       | `:Viewer` command Open %.pdf (or other format output)                          |
