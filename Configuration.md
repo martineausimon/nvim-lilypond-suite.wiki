@@ -132,7 +132,7 @@ hi(0, 'PreCondit',      { ctermfg = "cyan" })
 
 ## Highlight pitches for others languages
 
-If you use others languages for pitch names, you can configure nvim-lilypond-suite to highlight the right words with `pitches_language` option in [`require('nvls').setup()`](#configuration)
+If you use others languages for pitch names, you can configure nvim-lilypond-suite to highlight the right words with `pitches_language` option in [`require('nvls').setup()`](https://github.com/martineausimon/nvim-lilypond-suite/wiki/Configuration#customize-default-settings)
 
 For now, only *english*, *français*, *nohl* (no highlight) and *default* highlights are availables.  
 
