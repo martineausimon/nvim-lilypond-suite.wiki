@@ -29,7 +29,7 @@ Use [nvim-overseer](https://github.com/stevearc/overseer.nvim) to run a continuo
 
 Define a template for overseer somewhere in your configuration like this:
 
-```
+```lua
 local overseer = require('overseer')
 
 overseer.register_template({
